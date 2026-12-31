@@ -1,0 +1,20 @@
+# Range dans la page Releases les fichiers « Djuru-<version>-… » envoyés sur cette branche.
+name: Publier une version
+on:
+  push:
+    branches: [depot]
+permissions:
+  contents: write
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          v=$(ls Djuru-* | head -1 | cut -d- -f2)
+          [[ "$v" =~ ^[0-9.]+$ ]]
+          gh release view "v$v" >/dev/null 2>&1 || gh release create "v$v" --target main --title "Djuru $v" --notes-file notes.txt
+          gh release upload "v$v" Djuru-* --clobber

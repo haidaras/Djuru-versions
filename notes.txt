@@ -1,0 +1,5 @@
+Mettez à jour le téléphone ET le PC : les nouveautés ci-dessous ont besoin de la 2.43 des deux côtés.
+- Fichiers : un appui ouvre selon le genre. Un dossier s'ouvre, une photo ou une vidéo s'affiche, un document Word, Excel ou PDF s'ouvre sur le téléphone, un programme se lance sur le PC avec votre accord. Appui long pour les autres choix
+- Écran du PC : un joystick pour la souris, debout ou couché, avec Clic, Clic droit et Tenir
+- Vidéos et musiques du PC : recherche pendant que vous tapez, même avec une petite faute
+- Travaux PC : photos et fichiers échangés affichés en images
